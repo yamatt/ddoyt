@@ -156,7 +156,10 @@ id = "UCktCGXaNOhayFRU823ScWuA"
 name = "ElectroBoom"
 id = "UCJ0-OtVpF0wOKEqT2Z1HEtA"
 
-
 [[channels]]
 name = "Zac Builds"
 id = "UCqxM9T6ksiOVKIkb88S2r7Q"
+
+[[channels]]
+name = "Jeff Geerling"
+id = "UCR-DXc1voovS8nhAvccRZhg"
